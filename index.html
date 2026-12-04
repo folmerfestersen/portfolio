@@ -112,10 +112,25 @@
     .insta { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); align-items: start; }
     .insta blockquote.instagram-media { margin: 0 !important; min-width: 0 !important; width: 100% !important; }
     footer { padding: 32px 0 56px; color: var(--muted); font-size: 0.9rem; }
+    .tabs { display: flex; gap: 6px; padding-top: 24px; }
+    .tabs a {
+      padding: 8px 16px; border-radius: 999px; border: 1px solid var(--line);
+      color: var(--muted); text-decoration: none; font-weight: 500; font-size: 0.95rem;
+    }
+    .tabs a:hover { border-color: var(--accent); color: var(--fg); }
+    .tabs a[aria-current="page"] { background: var(--fg); border-color: var(--fg); color: var(--bg); }
+    header { padding-top: 40px !important; }
+    .trailer video { display: block; width: 100%; aspect-ratio: 16 / 9; border-radius: 14px; background: #000; border: 1px solid var(--line); margin-bottom: 16px; }
+    .facts { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; padding: 0; margin: 0; }
+    .facts li { padding: 6px 12px; border: 1px solid var(--line); border-radius: 999px; background: var(--card); font-size: 0.92rem; }
   </style>
 </head>
 <body>
   <div class="wrap">
+    <nav class="tabs" aria-label="Sider">
+      <a href="./" aria-current="page">Tv og video</a>
+      <a href="spil.html">Spil</a>
+    </nav>
     <header>
       <h1>Mikkel Folmer Festersen</h1>
       <p class="role"><strong>Tilrettelægger og Video Journalist</strong> | Video &amp; Content Producer</p>
